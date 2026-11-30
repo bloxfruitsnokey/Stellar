@@ -185,12 +185,12 @@ local Library do
 
 local Themes = {
     ["Preset"] = {
-        ["Background"] = Color3.fromRGB(25, 42, 34),
-        ["Outline"] = Color3.fromRGB(55, 95, 72),
-        ["Inline"] = Color3.fromRGB(35, 58, 46),
-        ["Accent"] = Color3.fromRGB(76, 175, 120),
-        ["Text"] = Color3.fromRGB(255, 255, 255),
-        ["Element"] = Color3.fromRGB(42, 68, 53)
+        ["Background"] = Color3.fromRGB(20, 39, 29),
+        ["Outline"] = Color3.fromRGB(49, 92, 61),
+        ["Inline"] = Color3.fromRGB(32, 60, 43),
+        ["Accent"] = Color3.fromRGB(131, 201, 74),
+        ["Text"] = Color3.fromRGB(244, 248, 242),
+        ["Element"] = Color3.fromRGB(43, 75, 53)
     }
 }
 
