@@ -183,16 +183,16 @@ local Library do
         ["RightAlt"]          = "RightAlt"
     }
 
-    local Themes = {
-        ["Preset"] = {
-            ["Background"] = FromRGB(10, 11, 12),
-            ["Outline"] = FromRGB(22, 24, 23),
-            ["Inline"] = FromRGB(18, 20, 22),
-            ["Accent"] = FromRGB(155, 229, 222),
-            ["Text"] = FromRGB(236, 245, 253),
-            ["Element"] = FromRGB(25, 29, 31)
-        }
+local Themes = {
+    ["Preset"] = {
+        ["Background"] = Color3.fromRGB(225, 42, 34),
+        ["Outline"] = Color3.fromRGB(55, 225, 72),
+        ["Inline"] = Color3.fromRGB(35, 58, 225),
+        ["Accent"] = Color3.fromRGB(225, 225, 120),
+        ["Text"] = Color3.fromRGB(255, 225, 225),
+        ["Element"] = Color3.fromRGB(225, 225, 225)
     }
+}
 
     Library.Theme = TableClone(Themes["Preset"])
 
